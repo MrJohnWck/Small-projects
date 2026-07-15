@@ -7,4 +7,3 @@ def quiz_game():
     for
 
 
-ook ok ok ok
